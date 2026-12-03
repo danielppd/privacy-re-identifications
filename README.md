@@ -1,3 +1,5 @@
+> **Entrega de Daniel Dias (Inteli, 2026):** reidentificação no Novo CAGED (MTE) com a biblioteca dos autores. Veja [`entrega/`](entrega/README.md): [relatório](entrega/relatorio.md), notebook executado e código. O restante deste repositório é o pycorrectmatch original (GPL-3.0).
+
 # CorrectMatch
 
 [![CI](https://github.com/computationalprivacy/pycorrectmatch/actions/workflows/test.yml/badge.svg)](https://github.com/computationalprivacy/pycorrectmatch/actions/workflows/test.yml)

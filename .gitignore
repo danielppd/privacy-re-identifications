@@ -10,3 +10,7 @@ dist/
 /jltest.*
 uv.lock
 docs/src/releasenotes.md
+entrega/dados/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
